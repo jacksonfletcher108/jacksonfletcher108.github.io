@@ -31,7 +31,7 @@
    months    Only show in these months (1 = Jan … 12 = Dec), e.g. [10, 11, 12]
    ===================================================================== */
 
-window.DATE_IDEAS_UPDATED = "2026-12-05";
+window.DATE_IDEAS_UPDATED = "2026-12-06";
 
 window.DATE_IDEAS = [
 
@@ -2192,10 +2192,10 @@ window.DATE_IDEAS = [
     title: "North Charleston Christmas Festival",
     desc: "A free parade and festival in Park Circle with food, music and Santa. The tree lighting is the night before.",
     plan: ["Get to Park Circle around 2 and walk the festival", "Grab a spot for the 3pm parade", "Dinner on East Montague after"],
-    tip: "Runs 2 to 6. It got moved for rain last year, so check the forecast and the city's page.",
+    tip: "Usually the first Saturday in December, 2 to 6. Check the city's page for the date.",
     tier: "ease", budget: 0, energy: "lazy", time: "short", when: "any",
     area: "Park Circle (N. Charleston)", cost: "Free", duration: "~3 hrs",
-    place: "Park Circle Community Building, 4800 Park Circle, North Charleston, SC", verify: true, start: "2026-12-05", end: "2026-12-05"
+    place: "Park Circle Community Building, 4800 Park Circle, North Charleston, SC", verify: true, months: [12]
   },
   {
     id: "mtp-holiday-market-2026",
@@ -2208,16 +2208,6 @@ window.DATE_IDEAS = [
     place: "Mount Pleasant Farmers Market Pavilion, 645 Coleman Blvd, Mount Pleasant, SC", verify: true, start: "2026-12-12", end: "2026-12-12"
   },
   {
-    id: "homegrown-holiday-bazaar-2026",
-    title: "Homegrown Holiday Bazaar",
-    desc: "A big local holiday market at Johns Island County Park with 100+ vendors, food trucks and bakeries.",
-    plan: ["Set a small gift budget for each other", "Shop the booths and grab lunch from a food truck", "Walk one of the park trails after"],
-    tip: "Runs 10 to 3. Go early before the best stuff sells out.",
-    tier: "ease", budget: 0, energy: "chill", time: "short", when: "day",
-    area: "Johns Island", cost: "Free (+ food and gifts)", duration: "~2 hrs",
-    place: "Johns Island County Park, 2662 Mullet Hall Rd, Johns Island, SC", verify: true, start: "2026-12-05", end: "2026-12-05"
-  },
-  {
     id: "pops-sounds-of-the-season-2026",
     title: "POPS holiday concert",
     desc: "The North Charleston POPS play a big holiday show with guest singers. Cozy, festive, and indoors.",
@@ -2226,16 +2216,6 @@ window.DATE_IDEAS = [
     tier: "send", budget: 2, energy: "lazy", time: "short", when: "day",
     area: "North Charleston", cost: "~$30–50 each + $10 parking", duration: "~2 hrs",
     place: "North Charleston Performing Arts Center, North Charleston, SC", verify: true, rainy: true, start: "2026-12-06", end: "2026-12-06"
-  },
-  {
-    id: "iop-holiday-street-festival-2026",
-    title: "Isle of Palms Holiday Street Festival",
-    desc: "Front Beach turns into a little holiday street fair with local vendors, music and Santa, usually capped off with a tree lighting.",
-    plan: ["Get to Front Beach around 3 and shop the booths", "Walk down to the sand for sunset", "Stay after dark for the lights"],
-    tip: "Runs 2 to 7. Roads near Front Beach close, so park a bit away and walk in.",
-    tier: "ease", budget: 0, energy: "chill", time: "short", when: "day",
-    area: "Isle of Palms", cost: "Free (+ food)", duration: "~3 hrs",
-    place: "Front Beach, Isle of Palms, SC", verify: true, start: "2026-12-05", end: "2026-12-05"
   },
   {
     id: "charleston-holiday-parade-2026",
