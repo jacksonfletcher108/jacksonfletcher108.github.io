@@ -31,7 +31,7 @@
    months    Only show in these months (1 = Jan … 12 = Dec), e.g. [10, 11, 12]
    ===================================================================== */
 
-window.DATE_IDEAS_UPDATED = "2026-12-10";
+window.DATE_IDEAS_UPDATED = "2026-12-11";
 
 window.DATE_IDEAS = [
 
@@ -1664,11 +1664,11 @@ window.DATE_IDEAS = [
     id: "parade-of-boats",
     title: "Holiday Parade of Boats",
     desc: "Boats covered in Christmas lights parading across the harbor.",
-    plan: ["Find the parade date and route", "Grab a spot by the water with cocoa", "Dinner nearby after"],
-    tip: "Get there early. The good viewing spots fill up.",
+    plan: ["Grab cocoa and get to The Battery before 5:30", "Watch the boats out by Castle Pinckney and Fort Sumter", "Dinner downtown after"],
+    tip: "The city paused it this year, so a local group is running a smaller one. Starts 5:30 Saturday.",
     tier: "ease", budget: 0, energy: "lazy", time: "short", when: "night",
     area: "Charleston Harbor", cost: "Free", duration: "~2 hrs",
-    place: "Waterfront Park, Charleston, SC", verify: true, months: [12]
+    place: "The Battery, Charleston, SC", verify: true, start: "2026-12-12", end: "2026-12-12"
   },
   {
     id: "holiday-market",
