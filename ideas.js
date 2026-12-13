@@ -31,7 +31,7 @@
    months    Only show in these months (1 = Jan … 12 = Dec), e.g. [10, 11, 12]
    ===================================================================== */
 
-window.DATE_IDEAS_UPDATED = "2026-12-12";
+window.DATE_IDEAS_UPDATED = "2026-12-13";
 
 window.DATE_IDEAS = [
 
@@ -1664,11 +1664,11 @@ window.DATE_IDEAS = [
     id: "parade-of-boats",
     title: "Holiday Parade of Boats",
     desc: "Boats covered in Christmas lights parading across the harbor.",
-    plan: ["Grab cocoa and get to The Battery before 5:30", "Watch the boats out by Castle Pinckney and Fort Sumter", "Dinner downtown after"],
-    tip: "The city paused it this year, so a local group is running a smaller one. Starts 5:30 Saturday.",
+    plan: ["Find the parade date and route", "Grab cocoa and a spot on The Battery", "Dinner downtown after"],
+    tip: "Usually a Saturday in mid-December around dusk. Get there early for a good spot.",
     tier: "ease", budget: 0, energy: "lazy", time: "short", when: "night",
     area: "Charleston Harbor", cost: "Free", duration: "~2 hrs",
-    place: "The Battery, Charleston, SC", verify: true, start: "2026-12-12", end: "2026-12-12"
+    place: "The Battery, Charleston, SC", verify: true, months: [12]
   },
   {
     id: "holiday-market",
@@ -2196,26 +2196,6 @@ window.DATE_IDEAS = [
     tier: "ease", budget: 0, energy: "lazy", time: "short", when: "any",
     area: "Park Circle (N. Charleston)", cost: "Free", duration: "~3 hrs",
     place: "Park Circle Community Building, 4800 Park Circle, North Charleston, SC", verify: true, months: [12]
-  },
-  {
-    id: "mtp-holiday-market-2026",
-    title: "Mount Pleasant Holiday Market",
-    desc: "The farmers market pavilion turns into a holiday craft show with local makers, treats, live music and Santa.",
-    plan: ["Pick one ornament for each other", "Get a caricature drawn together", "Grab lunch on Coleman after"],
-    tip: "Free to get in and free parking. Runs 11 to 4.",
-    tier: "ease", budget: 0, energy: "chill", time: "short", when: "day",
-    area: "Mount Pleasant", cost: "Free (+ gifts)", duration: "~2 hrs",
-    place: "Mount Pleasant Farmers Market Pavilion, 645 Coleman Blvd, Mount Pleasant, SC", verify: true, start: "2026-12-12", end: "2026-12-12"
-  },
-  {
-    id: "folly-christmas-parade-2026",
-    title: "Folly Beach Christmas Parade",
-    desc: "A goofy, small-town beach Christmas parade down Center Street with floats, bands and Santa.",
-    plan: ["Get to Folly before noon and grab a spot on Center Street", "Watch the parade roll by", "Follow it down to Folly River Park, then walk the beach"],
-    tip: "Parking fills up fast. Get there early or park off a side street and walk.",
-    tier: "ease", budget: 0, energy: "chill", time: "short", when: "day",
-    area: "Folly Beach", cost: "Free", duration: "~2 hrs",
-    place: "Center Street, Folly Beach, SC", verify: true, start: "2026-12-12", end: "2026-12-12"
   },
   {
     id: "charleston-christmas-special-2026",
