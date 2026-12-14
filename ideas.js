@@ -31,7 +31,7 @@
    months    Only show in these months (1 = Jan … 12 = Dec), e.g. [10, 11, 12]
    ===================================================================== */
 
-window.DATE_IDEAS_UPDATED = "2026-12-13";
+window.DATE_IDEAS_UPDATED = "2026-12-14";
 
 window.DATE_IDEAS = [
 
@@ -2168,26 +2168,6 @@ window.DATE_IDEAS = [
   },
   /* ================= DATED EVENTS ================= */
   {
-    id: "mtp-christmas-parade-2026",
-    title: "Mount Pleasant Christmas Light Parade",
-    desc: "Fireworks, then a lit-up parade down Coleman Boulevard with Santa on a fire truck.",
-    plan: ["Get there before the 5:30 fireworks", "Find a spot along Coleman Blvd", "Dinner on Shem Creek after"],
-    tip: "Coleman closes in sections starting around 4pm, so park early and walk.",
-    tier: "ease", budget: 0, energy: "lazy", time: "short", when: "night",
-    area: "Mount Pleasant", cost: "Free", duration: "~2.5 hrs",
-    place: "Coleman Boulevard, Mount Pleasant, SC", verify: true, start: "2026-12-13", end: "2026-12-13"
-  },
-  {
-    id: "summerville-christmas-parade-2026",
-    title: "Summerville Christmas Parade",
-    desc: "Summerville's big small-town parade. This year's theme is \"Christmas Stories.\"",
-    plan: ["Get downtown early for a spot", "Hot chocolate from a local shop", "Walk Hutchinson Square after"],
-    tip: "It's usually a Sunday afternoon. Check the start time the week of.",
-    tier: "ease", budget: 0, energy: "lazy", time: "short", when: "day",
-    area: "Summerville", cost: "Free", duration: "~2 hrs",
-    place: "Hutchinson Square, Summerville, SC", verify: true, start: "2026-12-13", end: "2026-12-13"
-  },
-  {
     id: "north-charleston-christmas-festival",
     title: "North Charleston Christmas Festival",
     desc: "A free parade and festival in Park Circle with food, music and Santa. The tree lighting is the night before.",
@@ -2196,6 +2176,26 @@ window.DATE_IDEAS = [
     tier: "ease", budget: 0, energy: "lazy", time: "short", when: "any",
     area: "Park Circle (N. Charleston)", cost: "Free", duration: "~3 hrs",
     place: "Park Circle Community Building, 4800 Park Circle, North Charleston, SC", verify: true, months: [12]
+  },
+  {
+    id: "harlem-globetrotters-2026",
+    title: "Harlem Globetrotters",
+    desc: "Trick shots, goofy bits and dunks. It's silly in the best way and fun even if you don't care about basketball.",
+    plan: ["Grab an early dinner near the Coliseum", "Get to your seats before tip off at 7", "Ice cream on the way home"],
+    tip: "Friday night show. Seats closer to the court are worth it for the bits with the crowd.",
+    tier: "ease", budget: 2, energy: "lazy", time: "short", when: "night",
+    area: "North Charleston", cost: "Tickets vary", duration: "~2.5 hrs",
+    place: "North Charleston Coliseum, 5001 Coliseum Dr, North Charleston, SC", verify: true, rainy: true, start: "2026-12-18", end: "2026-12-18"
+  },
+  {
+    id: "kc-sunshine-band-2027",
+    title: "KC and the Sunshine Band",
+    desc: "Disco classics you both know the words to. Easy night of singing along and dancing in your seats.",
+    plan: ["Dinner in North Charleston first", "Show starts at 7:30", "Dessert after if you're still wound up"],
+    tip: "It's a Thursday, so plan an easy dinner close by.",
+    tier: "ease", budget: 2, energy: "lazy", time: "short", when: "night",
+    area: "North Charleston", cost: "Tickets vary", duration: "~2.5 hrs",
+    place: "North Charleston Coliseum & Performing Arts Center, 5001 Coliseum Dr, North Charleston, SC", verify: true, rainy: true, start: "2027-01-28", end: "2027-01-28"
   },
   {
     id: "charleston-christmas-special-2026",
