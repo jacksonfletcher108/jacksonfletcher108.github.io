@@ -31,7 +31,7 @@
    months    Only show in these months (1 = Jan … 12 = Dec), e.g. [10, 11, 12]
    ===================================================================== */
 
-window.DATE_IDEAS_UPDATED = "2026-12-14";
+window.DATE_IDEAS_UPDATED = "2026-12-15";
 
 window.DATE_IDEAS = [
 
@@ -2196,6 +2196,16 @@ window.DATE_IDEAS = [
     tier: "ease", budget: 2, energy: "lazy", time: "short", when: "night",
     area: "North Charleston", cost: "Tickets vary", duration: "~2.5 hrs",
     place: "North Charleston Coliseum & Performing Arts Center, 5001 Coliseum Dr, North Charleston, SC", verify: true, rainy: true, start: "2027-01-28", end: "2027-01-28"
+  },
+  {
+    id: "holiday-pops-2026",
+    title: "Holiday Pops at the Gaillard",
+    desc: "The Charleston Symphony's big holiday show with carols, Christmas hits and Broadway star Cheyenne Jackson.",
+    plan: ["Pick a night and get tickets", "Dinner downtown before", "Walk Marion Square and King Street lights after"],
+    tip: "Shows Thursday to Saturday at 7:30, plus a Saturday matinee. Dress up a little, it's a fun excuse to.",
+    tier: "send", budget: 3, energy: "lazy", time: "short", when: "night",
+    area: "Downtown", cost: "Tickets vary", duration: "~2 hrs",
+    place: "Charleston Gaillard Center, 95 Calhoun St, Charleston, SC", verify: true, rainy: true, start: "2026-12-17", end: "2026-12-19"
   },
   {
     id: "charleston-christmas-special-2026",
