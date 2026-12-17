@@ -31,7 +31,7 @@
    months    Only show in these months (1 = Jan … 12 = Dec), e.g. [10, 11, 12]
    ===================================================================== */
 
-window.DATE_IDEAS_UPDATED = "2026-12-16";
+window.DATE_IDEAS_UPDATED = "2026-12-17";
 
 window.DATE_IDEAS = [
 
@@ -2206,6 +2206,16 @@ window.DATE_IDEAS = [
     tier: "send", budget: 3, energy: "lazy", time: "short", when: "night",
     area: "Downtown", cost: "Tickets vary", duration: "~2 hrs",
     place: "Charleston Gaillard Center, 95 Calhoun St, Charleston, SC", verify: true, rainy: true, start: "2026-12-17", end: "2026-12-19"
+  },
+  {
+    id: "druid-macbeth-2027",
+    title: "Macbeth by Druid at the Gaillard",
+    desc: "Ireland's Druid theatre company brings their take on Macbeth. Moody, dramatic and a real night out.",
+    plan: ["Pick a show and get tickets", "Early dinner downtown", "Talk it over on a walk down King Street after"],
+    tip: "Friday and Saturday nights at 7:30, plus a Saturday 2pm matinee if you'd rather go during the day.",
+    tier: "send", budget: 3, energy: "lazy", time: "short", when: "night",
+    area: "Downtown", cost: "Tickets vary", duration: "~3 hrs",
+    place: "Charleston Gaillard Center, 95 Calhoun St, Charleston, SC", verify: true, rainy: true, start: "2027-02-05", end: "2027-02-06"
   },
   {
     id: "charleston-christmas-special-2026",
