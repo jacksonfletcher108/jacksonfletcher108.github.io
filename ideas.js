@@ -31,7 +31,7 @@
    months    Only show in these months (1 = Jan … 12 = Dec), e.g. [10, 11, 12]
    ===================================================================== */
 
-window.DATE_IDEAS_UPDATED = "2026-12-17";
+window.DATE_IDEAS_UPDATED = "2026-12-18";
 
 window.DATE_IDEAS = [
 
@@ -2216,6 +2216,16 @@ window.DATE_IDEAS = [
     tier: "send", budget: 3, energy: "lazy", time: "short", when: "night",
     area: "Downtown", cost: "Tickets vary", duration: "~3 hrs",
     place: "Charleston Gaillard Center, 95 Calhoun St, Charleston, SC", verify: true, rainy: true, start: "2027-02-05", end: "2027-02-06"
+  },
+  {
+    id: "sewe-2027",
+    title: "Southeastern Wildlife Expo",
+    desc: "Downtown fills up with wildlife art, live birds of prey, dock diving dogs and retriever demos.",
+    plan: ["Start at Marion Square for the dog and bird shows", "Walk over to the art shows at the Gaillard", "Late lunch downtown"],
+    tip: "Day tickets are about $35 to $40. Go Friday if you can, Saturday gets packed.",
+    tier: "in", budget: 2, energy: "chill", time: "half", when: "day",
+    area: "Downtown", cost: "~$40 each", duration: "~4 hrs",
+    place: "Marion Square, Charleston, SC", verify: true, start: "2027-02-12", end: "2027-02-14"
   },
   {
     id: "charleston-christmas-special-2026",
