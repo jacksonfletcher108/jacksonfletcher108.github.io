@@ -31,7 +31,7 @@
    months    Only show in these months (1 = Jan … 12 = Dec), e.g. [10, 11, 12]
    ===================================================================== */
 
-window.DATE_IDEAS_UPDATED = "2026-12-18";
+window.DATE_IDEAS_UPDATED = "2026-12-19";
 
 window.DATE_IDEAS = [
 
@@ -2176,16 +2176,6 @@ window.DATE_IDEAS = [
     tier: "ease", budget: 0, energy: "lazy", time: "short", when: "any",
     area: "Park Circle (N. Charleston)", cost: "Free", duration: "~3 hrs",
     place: "Park Circle Community Building, 4800 Park Circle, North Charleston, SC", verify: true, months: [12]
-  },
-  {
-    id: "harlem-globetrotters-2026",
-    title: "Harlem Globetrotters",
-    desc: "Trick shots, goofy bits and dunks. It's silly in the best way and fun even if you don't care about basketball.",
-    plan: ["Grab an early dinner near the Coliseum", "Get to your seats before tip off at 7", "Ice cream on the way home"],
-    tip: "Friday night show. Seats closer to the court are worth it for the bits with the crowd.",
-    tier: "ease", budget: 2, energy: "lazy", time: "short", when: "night",
-    area: "North Charleston", cost: "Tickets vary", duration: "~2.5 hrs",
-    place: "North Charleston Coliseum, 5001 Coliseum Dr, North Charleston, SC", verify: true, rainy: true, start: "2026-12-18", end: "2026-12-18"
   },
   {
     id: "kc-sunshine-band-2027",
